@@ -1,0 +1,2 @@
+# foody-dynamic
+menu
